@@ -85,8 +85,10 @@
 
 <div align="center">
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=sloplott&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=sloplott&layout=compact&theme=github_dark&hide_border=true&locale=pt-br)
+![Estatísticas do GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sloplott&theme=github_dark)
+![Linguagens por repositório](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sloplott&theme=github_dark)
+
+![Sequência de contribuições](https://streak-stats.demolab.com?user=sloplott&theme=github-dark-blue&locale=pt_BR&hide_border=true)
 
 </div>
 
