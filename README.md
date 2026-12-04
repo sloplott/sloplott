@@ -13,8 +13,6 @@
 ### ⚙️ Sobre mim
 
 - 🛰️ Analista de NOC na **BRSUPER Internet**, cuidando de rede, monitoramento e infraestrutura de provedor.
-- 🎮 Desenvolvo o **BRSUPER Gaming**, painel próprio para administrar servidores de jogo (Minecraft, ARK e outros) sobre o Pelican.
-- 📡 Criei o **Sentinela**, um downdetector próprio com sondas regionais e integração com MikroTik.
 - 🔧 Gosto de automatizar a operação: alertas, scripts, painéis e integrações entre sistemas.
 
 ---
