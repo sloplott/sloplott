@@ -86,7 +86,6 @@
 <div align="center">
 
 ![Estatísticas do GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sloplott&theme=github_dark)
-![Linguagens por repositório](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sloplott&theme=github_dark)
 
 ![Sequência de contribuições](https://streak-stats.demolab.com?user=sloplott&theme=github-dark-blue&locale=pt_BR&hide_border=true)
 
