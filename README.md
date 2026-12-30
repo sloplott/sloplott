@@ -7,7 +7,7 @@ Trabalho na BRSuper Internet, cuidando de rede, monitoramento e infraestrutura d
 ### Projetos
 
 <a href="https://github.com/Atalaia-Labs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sloplott/sloplott/main/images/sentinela-dark.svg"><img alt="Sentinela, da Atalaia Labs: mostra ao NOC o que parou, onde e desde quando" src="https://raw.githubusercontent.com/sloplott/sloplott/main/images/sentinela-light.svg" width="410"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sloplott/sloplott/main/images/defesa-civil-dark.svg"><img alt="Defesa Civil, projeto integrador do curso de GTI: protótipo de site para registrar e acompanhar denúncias de risco" src="https://raw.githubusercontent.com/sloplott/sloplott/main/images/defesa-civil-light.svg" width="410"></picture>
+<a href="https://github.com/sloplott/defesa-civil-denuncias"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sloplott/sloplott/main/images/defesa-civil-dark.svg"><img alt="Defesa Civil, projeto integrador do curso de GTI: protótipo de site para registrar e acompanhar denúncias de risco" src="https://raw.githubusercontent.com/sloplott/sloplott/main/images/defesa-civil-light.svg" width="410"></picture></a>
 
 ### Tecnologias
 
